@@ -63,6 +63,8 @@
 > - Icon là SVG nội tuyến `.invite__emo`: viền và mắt màu `--gold`, mặt phủ vàng 14%, má `--rose`.
 > - Ngoặc kép quanh "anh" bị dính chữ: bọc `.invite__q` (nowrap), ngoặc mở cách .07em, ngoặc đóng .08em.
 >
+> **03/12/2026 (GitHub):** MM có repo riêng công khai https://github.com/gnhatanh2004/MM; link cố định GitHub Pages https://gnhatanh2004.github.io/MM/ (index.html gốc chuyển tới prototype/, có .nojekyll). Sửa xong phải commit + push thì trang mới cập nhật. Pages phân biệt hoa/thường tên file.
+>
 > **03/12/2026 (bí mật 707 có giọng):**
 > - Câu bí mật đổi "707 ♥ bạn" thành "707 ♥ em" (cửa sổ hack + dòng terminal góc).
 > - Thêm giọng 707 "Honey, I love you!" (`assets/voice/sticker/seven-love.mp3`, 1,57s, mono, cắt lặng, mức âm ngang zen/jaehee-sticker). Nguồn: blog mysticmessengeraudio.tumblr.com, bài 150351540909.
